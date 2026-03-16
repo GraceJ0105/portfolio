@@ -7,27 +7,27 @@ export default function Home() {
       {/* Navbar */}
       <nav className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
         <div className="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
-          <a href="#" className="text-xl font-bold text-blue-600">
+          <a href="#" className="text-xl font-bold text-blue-800">
             Grace Johnson
           </a>
           <ul className="flex space-x-6 text-sm md:text-base font-medium">
             <li>
-              <a href="#" className="hover:text-blue-600">
+              <a href="#" className="hover:text-blue-800">
                 Home
               </a>
             </li>
             <li>
-              <a href="#about-section" className="hover:text-blue-600">
+              <a href="#about-section" className="hover:text-blue-800">
                 About
               </a>
             </li>
             <li>
-              <a href="#projects-section" className="hover:text-blue-600">
+              <a href="#projects-section" className="hover:text-blue-800">
                 Projects
               </a>
             </li>
             <li>
-              <a href="#contact-section" className="hover:text-blue-600">
+              <a href="#contact-section" className="hover:text-blue-800">
                 Contact
               </a>
             </li>
@@ -39,32 +39,28 @@ export default function Home() {
       <main className="pt-24 px-4 max-w-5xl mx-auto">
         {/* About */}
         <section id="about-section" className="mb-12">
-          <h2 className="text-3xl font-bold mb-4">[README]</h2>
-          <p className="mb-4 leading-7">
-            Hi 👋 I’m Grace.
-            <br />
-            <br />
-            I’m a passionate and curious software engineer who thrives on
-            building user-focused, scalable features — especially with React,
-            JavaScript, and modern web frameworks. Since moving into tech, I’ve
-            quickly made an impact by picking up complex tickets, contributing
-            to high-scale projects (like migrating 9M+ customer records), and
-            refactoring legacy code into modern, maintainable components.
-          </p>
-          <p className="mb-4 leading-7">
-            I enjoy collaborating across disciplines to deliver seamless user
-            experiences, and I’m confident presenting technical work to both
-            tech and non-tech audiences. My current stack includes React,
-            Next.JS and SQL, with growing experience in Java and backend APIs.
-          </p>
-          <p className="mb-4 leading-7">
-            In this portfolio, you’ll find snapshots of projects that reflect my
-            growth — including personal builds and work-in-progress projects
-            shared on GitHub. I’m excited to keep learning, solve meaningful
-            problems, and bring both my management background and technical
-            skills to dynamic dev teams.
-          </p>
-          <p className="leading-7">Let’s connect if you have opportunities!</p>
+          <h2 className="text-3xl font-bold mb-6">[README]</h2>
+          <div className="space-y-6 text-lg leading-relaxed">
+            <p className="text-2xl font-semibold mb-4">
+              Hi 👋 I'm Grace.
+            </p>
+            
+            <p>
+              I'm a software engineer focused on building <span className="font-semibold text-blue-800">reliable, user-focused web applications</span>. My recent work has centred on <span className="font-semibold text-blue-800">React</span> and <span className="font-semibold text-blue-800">TypeScript</span>, delivering customer-facing features in fast-moving environments — including contributing to a <span className="font-semibold text-blue-800">9M+ user data migration</span> and helping ship a new <span className="font-semibold text-blue-800">integrated betslip experience</span> connecting users with partner bookmakers.
+            </p>
+
+            <p>
+              I enjoy solving complex problems and turning <span className="font-semibold text-blue-800">messy legacy systems into maintainable, scalable code</span>. I've worked closely with product, design, and external stakeholders to deliver features that balance technical quality with real user needs.
+            </p>
+
+            <p>
+              My current toolkit includes <span className="font-semibold text-blue-800">React</span>, <span className="font-semibold text-blue-800">TypeScript</span>, <span className="font-semibold text-blue-800">Next.js</span>, <span className="font-semibold text-blue-800">SQL</span>, and <span className="font-semibold text-blue-800">Java</span>, and I'm increasingly exploring cloud infrastructure with <span className="font-semibold text-blue-800">AWS</span>. I'm also interested in <span className="font-semibold text-blue-800">performance-driven UI development</span> and interactive experiences, which has led me to experiment with tools like <span className="font-semibold text-blue-800">PixiJS</span> in personal projects.
+            </p>
+
+            <p>
+              This portfolio highlights my personal builds as I continue growing toward a mid-level engineering role.
+            </p>
+          </div>
         </section>
 
         {/* Projects */}
@@ -92,7 +88,7 @@ export default function Home() {
               href="mailto:gejohnson_15@hotmail.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-3 p-6 border border-gray-300 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 bg-white text-blue-600 font-semibold"
+              className="flex items-center space-x-3 p-6 border border-gray-300 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 bg-white text-blue-800 font-semibold"
             >
               <span className="text-2xl">📧</span>
               <span>Email</span>
@@ -103,7 +99,7 @@ export default function Home() {
               href="https://github.com/GraceJ0105"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-3 p-6 border border-gray-300 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 bg-white text-blue-600 font-semibold"
+              className="flex items-center space-x-3 p-6 border border-gray-300 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 bg-white text-blue-800 font-semibold"
             >
               <span className="text-2xl">👩‍💻</span>
               <span>GitHub</span>
@@ -114,7 +110,7 @@ export default function Home() {
               href="https://www.linkedin.com/in/graceeleanorjohnson/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-3 p-6 border border-gray-300 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 bg-white text-blue-600 font-semibold"
+              className="flex items-center space-x-3 p-6 border border-gray-300 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 bg-white text-blue-800 font-semibold"
             >
               <span className="text-2xl">🔗</span>
               <span>LinkedIn</span>

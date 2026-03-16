@@ -1,5 +1,11 @@
 const projects = [
   {
+    title: "Habitat Matching Game",
+    videoLink: "/media/habitat-matching-game-demo.mov",
+    externalLink: "https://main.d2aescroxghrb5.amplifyapp.com",
+    frameworks: ["PixiJS", "TypeScript", "Vite", "AWS Amplify"],
+  },
+  {
     title: "Biodiversity Net Gain Calculator",
     videoLink: "/media/biodiversity-net-gain-calculator-demo.mov",
     externalLink:
