@@ -1,5 +1,5 @@
-# 👋 Welcome to my portfolio! 
+# 👋 Welcome to my portfolio!
 
-Built using Next.JS and deployed on Vercel 
+Built using Next.JS and deployed on Vercel
 
-[graceejohnson.com](https://www.graceejohnson.com/) 
+[graceejohnson.com](https://www.graceejohnson.com/)

@@ -41,24 +41,60 @@ export default function Home() {
         <section id="about-section" className="mb-12">
           <h2 className="text-3xl font-bold mb-6">[README]</h2>
           <div className="space-y-6 text-lg leading-relaxed">
-            <p className="text-2xl font-semibold mb-4">
-              Hi 👋 I'm Grace.
-            </p>
-            
+            <p className="text-2xl font-semibold mb-4">Hi 👋 I&apos;m Grace.</p>
+
             <p>
-              I'm a software engineer focused on building <span className="font-semibold text-blue-800">reliable, user-focused web applications</span>. My recent work has centred on <span className="font-semibold text-blue-800">React</span> and <span className="font-semibold text-blue-800">TypeScript</span>, delivering customer-facing features in fast-moving environments — including contributing to a <span className="font-semibold text-blue-800">9M+ user data migration</span> and helping ship a new <span className="font-semibold text-blue-800">integrated betslip experience</span> connecting users with partner bookmakers.
+              I&apos;m a software engineer focused on building{" "}
+              <span className="font-semibold text-blue-800">
+                reliable, user-focused web applications
+              </span>
+              . My recent work has centred on{" "}
+              <span className="font-semibold text-blue-800">React</span> and{" "}
+              <span className="font-semibold text-blue-800">TypeScript</span>,
+              delivering customer-facing features in fast-moving environments —
+              including contributing to a{" "}
+              <span className="font-semibold text-blue-800">
+                9M+ user data migration
+              </span>{" "}
+              and helping ship a new{" "}
+              <span className="font-semibold text-blue-800">
+                integrated betslip experience
+              </span>{" "}
+              connecting users with partner bookmakers.
             </p>
 
             <p>
-              I enjoy solving complex problems and turning <span className="font-semibold text-blue-800">messy legacy systems into maintainable, scalable code</span>. I've worked closely with product, design, and external stakeholders to deliver features that balance technical quality with real user needs.
+              I enjoy solving complex problems and turning{" "}
+              <span className="font-semibold text-blue-800">
+                messy legacy systems into maintainable, scalable code
+              </span>
+              . I&apos;ve worked closely with product, design, and external
+              stakeholders to deliver features that balance technical quality
+              with real user needs.
             </p>
 
             <p>
-              My current toolkit includes <span className="font-semibold text-blue-800">React</span>, <span className="font-semibold text-blue-800">TypeScript</span>, <span className="font-semibold text-blue-800">Next.js</span>, <span className="font-semibold text-blue-800">SQL</span>, and <span className="font-semibold text-blue-800">Java</span>, and I'm increasingly exploring cloud infrastructure with <span className="font-semibold text-blue-800">AWS</span>. I'm also interested in <span className="font-semibold text-blue-800">performance-driven UI development</span> and interactive experiences, which has led me to experiment with tools like <span className="font-semibold text-blue-800">PixiJS</span> in personal projects.
+              My current toolkit includes{" "}
+              <span className="font-semibold text-blue-800">React</span>,{" "}
+              <span className="font-semibold text-blue-800">TypeScript</span>,{" "}
+              <span className="font-semibold text-blue-800">Next.js</span>,{" "}
+              <span className="font-semibold text-blue-800">SQL</span>, and{" "}
+              <span className="font-semibold text-blue-800">Java</span>, and
+              I&apos;m increasingly exploring cloud infrastructure with{" "}
+              <span className="font-semibold text-blue-800">AWS</span>. I&apos;m
+              also interested in{" "}
+              <span className="font-semibold text-blue-800">
+                performance-driven UI development
+              </span>{" "}
+              and interactive experiences, which has led me to experiment with
+              tools like{" "}
+              <span className="font-semibold text-blue-800">PixiJS</span> in
+              personal projects.
             </p>
 
             <p>
-              This portfolio highlights my personal builds as I continue growing toward a mid-level engineering role.
+              This portfolio highlights my personal builds as I continue growing
+              toward a mid-level engineering role.
             </p>
           </div>
         </section>
